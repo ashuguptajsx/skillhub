@@ -32,7 +32,7 @@ function dijkstra(graph: Graph, start: string): { [key: string]: number } {
       const newDistance = distances[currentNode] + distance;
 
       // ❌ Error #1: Typo in property name 'distnaces' (should be 'distances')
-      if (newDistance < distnaces[neighbor]) {
+if (newDistance < distances[neighbor]) {
         distances[neighbor] = newDistance;
       }
     }
